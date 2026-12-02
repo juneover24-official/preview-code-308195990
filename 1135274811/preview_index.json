@@ -1,7 +1,7 @@
 {
   "qq_number": "308195990",
   "group_number": "1135274811",
-  "updated_at": "2026-12-02T08:41:21+00:00",
+  "updated_at": "2026-12-02T08:42:12+00:00",
   "skins": [
     {
       "name": "青の心动时刻（闷闷音效）",
@@ -65,6 +65,13 @@
       "thumb": "青_极简_雪_脆脆音效.bdi_py_26_light_thumb.png",
       "full": "青_极简_雪_脆脆音效.bdi_py_26_light_thumb.png",
       "file_id": "52342517"
+    },
+    {
+      "name": "青の极简●雪（闷闷音效）",
+      "file": "青_极简_雪_闷闷音效.bdi",
+      "thumb": "青_极简_雪_闷闷音效.bdi_py_26_light_thumb.png",
+      "full": "青_极简_雪_闷闷音效.bdi_py_26_light_thumb.png",
+      "file_id": "52177268"
     }
   ]
 }
