@@ -1,7 +1,7 @@
 {
   "qq_number": "308195990",
   "group_number": "1135274811",
-  "updated_at": "2026-12-20T07:02:24+00:00",
+  "updated_at": "2026-12-20T07:03:29+00:00",
   "skins": [
     {
       "name": "青の心动时刻（闷闷音效）",
@@ -102,18 +102,18 @@
       "file_id": "52573084"
     },
     {
-      "name": "青の仿ios^圣诞（闷闷音效）",
-      "file": "青_仿ios_圣诞_闷闷音效_-添加融合底.bdi",
-      "thumb": "青_仿ios_圣诞_闷闷音效_-添加融合底.bdi_py_26_light_thumb.png",
-      "full": "青_仿ios_圣诞_闷闷音效_-添加融合底.bdi_py_26_light_thumb.png",
-      "file_id": "52791219"
-    },
-    {
       "name": "青の仿ios^圣诞（脆脆音效）",
       "file": "青_仿ios_圣诞_脆脆音效.bds",
       "thumb": "青_仿ios_圣诞_脆脆音效.bds_py_26_light_thumb.png",
       "full": "青_仿ios_圣诞_脆脆音效.bds_py_26_light_thumb.png",
       "file_id": "52545190"
+    },
+    {
+      "name": "青の仿ios^圣诞（闷闷音效）",
+      "file": "青_仿ios_圣诞_闷闷音效_-添加融合底.bdi",
+      "thumb": "青_仿ios_圣诞_闷闷音效_-添加融合底.bdi_py_26_light_thumb.png",
+      "full": "青_仿ios_圣诞_闷闷音效_-添加融合底.bdi_py_26_light_thumb.png",
+      "file_id": "52791219"
     }
   ]
 }
