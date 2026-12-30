@@ -1,6 +1,7 @@
 {
   "qq_number": "308195990",
   "group_number": "1141106307",
+  "updated_at": "2026-12-30T07:18:10+00:00",
   "skins": [
     {
       "name": "（脆）青の一起去野餐嘛｜有立绘",
@@ -8,7 +9,13 @@
       "thumb": "脆_青_一起去野餐嘛_有立绘.bds_py_26_light_thumb.png",
       "full": "脆_青_一起去野餐嘛_有立绘.bds_py_26_light_thumb.png",
       "file_id": "asset_e30930adf3324c23a171076a0292a972"
+    },
+    {
+      "name": "（闷闷）青のNewYear▪2027",
+      "file": "闷闷_青_NewYear_2027.bds",
+      "thumb": "闷闷_青_NewYear_2027.bds_py_26_light_thumb.png",
+      "full": "闷闷_青_NewYear_2027.bds_py_26_light_thumb.png",
+      "file_id": "asset_64b14c66d65d486f9368a05b3d3665f4"
     }
-  ],
-  "updated_at": "2026-12-24T09:28:48+00:00"
+  ]
 }
