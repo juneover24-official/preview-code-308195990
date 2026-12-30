@@ -1,7 +1,7 @@
 {
   "qq_number": "308195990",
   "group_number": "1141106307",
-  "updated_at": "2026-12-30T07:19:30+00:00",
+  "updated_at": "2026-12-30T07:19:35+00:00",
   "skins": [
     {
       "name": "（脆）青の一起去野餐嘛｜有立绘",
@@ -58,6 +58,13 @@
       "thumb": "脆_青_一起去野餐嘛_无立绘-添加融合底.bdi_py_26_light_thumb.png",
       "full": "脆_青_一起去野餐嘛_无立绘-添加融合底.bdi_py_26_light_thumb.png",
       "file_id": "asset_2d8b9ee85114468d9884ebebd326dcf1"
+    },
+    {
+      "name": "（闷）青の一起去野餐嘛｜无立绘",
+      "file": "闷_青_一起去野餐嘛_无立绘-添加融合底.bdi",
+      "thumb": "闷_青_一起去野餐嘛_无立绘-添加融合底.bdi_py_26_light_thumb.png",
+      "full": "闷_青_一起去野餐嘛_无立绘-添加融合底.bdi_py_26_light_thumb.png",
+      "file_id": "asset_e73291a408344e05871bf69cb64bc66a"
     }
   ]
 }
